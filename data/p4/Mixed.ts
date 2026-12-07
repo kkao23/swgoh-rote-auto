@@ -460,6 +460,34 @@ export const mixedGenericP4: dataType[] = [
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO],
     },
+    {
+        lead: 'Cassian Undercover',
+        gameId: 'CASSIANUNDERCOVER',
+        others: 'Vel ( Omicron ), Kleya, Cinta, Cassian',
+        notes: 'Full Autoplay',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Justpure CR',
+        omi: true
+    },
+    {
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb-NRP, Ward, Grogu & Anzellans, R5',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    },
+    {
+        lead: 'Darth Jar Jar',
+        gameId: 'DARTHJARJAR',
+        others: 'Ronin, Yoda - DSV, DVDE, Dooku',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    }
 ]
 
 export const jabbaP4: dataType[] = [

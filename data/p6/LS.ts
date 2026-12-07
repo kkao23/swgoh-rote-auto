@@ -96,6 +96,15 @@ export const genericLSP6: dataType[] = [
     gameId: 'CASSIANUNDERCOVER',
     creator: 'anonymous',
     omi: true
+},
+{
+    lead: 'GL Mando',
+    gameId: 'GLMANDOGROGU',
+    others: 'GroCart, R5-D4, Zeb (Pilot), Colonel Ward',
+    notes: 'Auto',
+    videos: [],
+    difficulty: difficulty.EASY,
+    creator: 'Artha Dragon',
 }
 ]
 

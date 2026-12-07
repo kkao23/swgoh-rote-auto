@@ -93,6 +93,17 @@ export const lsTopLeftP5: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: 'GRANDMASTERLUKE, LEIAJEDITRAINING, JEDIKNIGHTCAL',
         creator: 'anonymous',
+    },
+    {
+        lead: 'Cassian Undercover',
+        gameId: 'CASSIANUNDERCOVER',
+        others: 'Kleya, Luthen, Vel, Cinta',
+        notes: 'Auto SWGOH ROTE TB P5 LS (Ring of Kafrene) - Top CM: Cassian Undercover (auto)',
+        videos: [
+            { url: 'https://youtu.be/FghgtUIfeU8' },
+        ],
+        difficulty: difficulty.EASY,
+        creator: 'Mar Trepodi',
     }
 ]
 
@@ -200,6 +211,26 @@ export const lsTopMidP5: dataType[] = [
         videos: [{ url: 'https://youtu.be/fa3yMKjca6s?t=432', creator: 'BitDynasty' }],
         difficulty: difficulty.EASY,
         omi: true,
+    },
+    {
+        lead: 'The Mandalorian and Grogu',
+        others: 'Pilot Zeb, Col. Ward, R5, Grogu and the Anzellans. Any New Repulic should work',
+        notes: 'Auto',
+        videos: [{url: 'https://youtu.be/E-bBQtGewII?si=mSxkGo9M9LN8bZU6'}],
+        gameId: 'GLMANDOGROGU',
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO]
+    },
+    {
+        lead: 'Cassian Andor (Undercover)',
+        others: 'Vel (omicron), Cinta, Kleya, Luthen (or any other 5th)',
+        notes: 'Auto Recommeded with Vel omicron',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'CASSIANUNDERCOVER',
+        creator: 'Artha Dragon',
+        omi: true
     }
 ]
 
@@ -279,7 +310,25 @@ export const lsBottomP5: dataType[] = [
         creator: 'BailWritte',
         omi: true,
         gameId: 'JEDIKNIGHTCAL, JEDIMASTERMACEWINDU, DEPABILLABA',
-    }   
+    },
+    {
+        lead: 'Mandalorian & Grogu',
+        gameId: 'GLMANDOGROGU',
+        others: 'Cara Dune, Pilot Zeb, Ward, Grogu & Anzellans',
+        notes: 'remove Death Trooper buff w/ GL Mando, then hit auto. Cara stun locks enemies most of the battle.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'statix',
+    },
+    {
+        lead: 'The Mandalorian and Grogu (Auto)',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb (Pilot), Cara Dune, Colonel Ward, Grogu and Anzellans',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    }
 ]
 
 export const lsShipsP5: dataType[] = [

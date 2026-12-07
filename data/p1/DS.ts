@@ -439,7 +439,16 @@ export const topDSP1: dataType[] = [
         notes: "Manual",
         videos: [],
         difficulty: difficulty.EASY,
-    }
+    },
+    {
+        lead: 'Veers', gameId: 'VEERS',
+        others: 'Dark Trooper, Piett, Starck, Range Trooper',
+        notes: 'mark Dark Trooper with Piett, auto. Some RNG with who Droideka kills in wave 1',
+        videos: [{ url: 'https://youtu.be/DkNKlAd04Vo?si=rVRM2CkNwWpQ4VrR' }],
+        difficulty: difficulty.EASY,
+        successRate: successRate.USUALLY,
+        interactionType: [interactionType.TARGET_START],
+    },
 ];
 
 export const lvP1: dataType[] = [

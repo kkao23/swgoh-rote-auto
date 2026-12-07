@@ -218,6 +218,15 @@ export const lsGenericP4: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "COBBVANTH, LOBOT, JAWASCAVENGER, CHIEFNEBIT, CORUSCANTUNDERWORLDPOLICE",
         creator: "Anonymous"
+    },
+    {
+        lead: 'The Mandalorian & Grogu',
+        gameId: 'GLMANDO',
+        others: 'R5D4, Grogu & Anzellans, Mara Jade Skywalker, Zeb Orrelios (New Republic Pilot)',
+        notes: 'I used high relic characters R9/R10 didn’t Auto but prob Could have. Battle was Super easy. Used system recommends Mods, nothing special. 100% Win at R9/10 tier. Can not guarantee results at lower Relics.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
     }
 ]
 

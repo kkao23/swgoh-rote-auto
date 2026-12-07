@@ -530,6 +530,15 @@ export const rightLSP2: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "COMMANDERLUKESKYWALKER, HANSOLO, C3POCHEWBACCA, C3POLEGENDARY, CHEWBACCALEGENDARY",
         creator: "Anonymous"
+    },
+    {
+        lead: 'The Mandalorian and Grogu',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb (New Republic Pilot), Colonel Ward, Cara Dune, Grogu and Anzellans',
+        notes: 'Full Auto; no Ult on Mando',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
     }
 ]
 

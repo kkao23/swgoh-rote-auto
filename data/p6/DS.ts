@@ -66,6 +66,15 @@ export const dsGenericLeftP6: dataType[] = [
         interactionType: [interactionType.AUTO],
         omi: true
     },
+    {
+        lead: 'Veers', gameId: 'VEERS',
+        others: 'Dark Trooper, Piett, Starck, Range Trooper',
+        notes: 'mark Dark Trooper with Piett, auto',
+        videos: [{ url: 'https://youtu.be/NcaWyYMZia8?si=DeyssAOlax8AIY4L' }],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.TARGET_START],
+    },
 ]
 
 export const dsGenericRightP6: dataType[] = [

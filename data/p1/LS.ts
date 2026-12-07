@@ -549,11 +549,12 @@ export const genericLSP1: dataType[] = [
     },
     {
         lead: 'The Mandalorian and Grogu',
-        others: 'Pilot Zeb, Col. Ward, Cara Dune, Grogu and the Anzellans',
+        others: 'Pilot Zeb, Col. Ward, Cara Dune, Grogu and the Anzellans. Any New Repulic should work',
         notes: 'Auto',
-        videos: [],
-        difficulty: difficulty.EASY,
-        creator: 'Jim',
+        videos: [{url: 'https://youtu.be/qEbO7PO2dw0?si=wkf_i2ca_HQKR1En'}],
         gameId: 'GLMANDOGROGU',
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO]
     }
 ]

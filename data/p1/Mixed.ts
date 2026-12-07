@@ -375,6 +375,16 @@ export const mixedP1: dataType[] = [
         gameId: 'ADMIRALRADDUS',
         creator: 'Nocebo',
     },
+    {
+        lead: 'Rotta', gameId: 'RACCOON',
+        leadFull: 'Rotta the Hutt',
+        others: 'Gam Guard, Mob Enforcer, Greedo, Cad Bane',
+        notes: 'Easy auto',
+        videos: [{ url: 'https://youtu.be/_YJqevm7KAo?si=gT9oBin03hQ-xc8a', }],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+    },
 ]
 
 export const jabbaP1: dataType[] = [

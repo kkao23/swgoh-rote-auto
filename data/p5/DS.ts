@@ -89,6 +89,16 @@ export const dsBottomRightP5: dataType[] = [
         creator: 'Rezzy',
         gameId: 'DARTHJARJAR'
     },
+    {
+        lead: 'Captain Enoch (Omicron)',
+        gameId: 'CAPTAINENOCH',
+        others: 'Night trooper, scout trooper, death trooper, Death trooper (Peridea)',
+        notes: 'All characters were relic 9, I did not Auto. Phase 1 was easy, phase 2 go slow and take your time.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+        omi: true
+    }
 ]
 
 export const dsTopMidP5: dataType[] = [
@@ -257,6 +267,15 @@ export const dsLeftP5: dataType[] = [
         difficulty: difficulty.EASY,
         creator: 'Mar Trepodi',
     },
+    {
+        lead: 'General Veers',
+        gameId: 'VEERS',
+        others: 'Grand Moff Gideon, Admiral Piett, Dark Trooper, Colonel Starck',
+        notes: 'You always get the first turn, and just normal attacking to let the mass assists do their thing',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Artha Dragon',
+    }
 ]
 
 export const dsInqsP5: dataType[] = [

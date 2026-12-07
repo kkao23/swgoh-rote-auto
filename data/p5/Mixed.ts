@@ -173,6 +173,18 @@ export const mixedCombatTopRightP5: dataType[] = [
         videos: [{ url: 'https://youtu.be/fa3yMKjca6s?t=482', creator: 'BitDynasty' }],
         difficulty: difficulty.EASY,
         omi: true,
+    },
+    {
+        lead: 'Darth Jar Jar',
+        gameId: 'DARTHJARJAR',
+        others: 'oDSV, Ronin, Traya, Savage',
+        notes: 'Auto. Yoda DSV omicron likely required. Traya and Savage can probably be swapped for other Sith. SWGOH ROTE TB P5 Mix (Vandor) - Top CM: Darth Jar Jar (auto)',
+        videos: [
+            { url: 'https://youtu.be/VPPPr6kSnF4' },
+        ],
+        difficulty: difficulty.EASY,
+        creator: 'Mar Trepodi',
+        omi: true
     }
 ]
 

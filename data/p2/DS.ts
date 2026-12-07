@@ -132,6 +132,15 @@ export const acklayDSP2: dataType[] = [
         creator: 'anonymous',
         gameId: 'DARTHJARJAR',
     },
+    {
+        lead: 'General Veers',
+        gameId: 'VEERS',
+        others: 'Moff Gideon, Range tropper, Admiral Piett, Dark Tropper',
+        notes: 'My Squad was all Relic 9 just FYI. GV did get ko. Rest where fine.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    }
 ]
 
 export const reekDSP2: dataType[] = [
@@ -406,7 +415,7 @@ export const shipsDSP2: dataType[] = [
     },
     {
         lead: 'Leviathan', gameId: 'CAPITALLEVIATHAN',
-        others: 'Sith Fighter, FCI, Sith Bomber, MKVI Interceptor, Tie Dagger, Scimitar, Emp Shuttle',
+        others: 'Sith Fighter, FCI, B-28 Bomber, MKVI Interceptor, Tie Dagger, Scimitar, Emp Shuttle',
         notes: 'this is super hard, watch the video',
         videos: [{ url: 'https://www.youtube.com/watch?v=v5AJ8YN5E1o&pp=ygUbc3dnb2ggcm90ZSBnZW9ub3NpcyBtaXNzaW9u', creator: 'BitDynasty' }],
         icon: '/icons/ships/tex.charui_leviathan.png',

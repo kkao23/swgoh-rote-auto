@@ -40,6 +40,15 @@ export const topWampaP6: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         gameId: "MANDALORBOKATAN, THEMANDALORIANBESKARARMOR, PAZVIZSLA, IG12, BOKATAN",
+    },
+    {
+        lead: 'Queen Amidala',
+        others: 'Master Qui-Gon, Padawan Obi-Wan, +2 non-scoundrel, non-GL Galactic Republic (GK and Snips for me)',
+        notes: 'POW does the heavy lifting by ignoring protection/bonus protection on Wampas. Must be non-scoundrel non-GL GR squad to summon QA decoy. First ally reduced to 0 health in each wave gains dmg immunity which cannot be dispelled, makes decoy unkillable.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'QUEENAMIDALA',
+        creator: 'WraithSquadron',
     }
 ]
 

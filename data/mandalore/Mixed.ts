@@ -337,6 +337,15 @@ export const mandaloreGeneric: dataType[] = [
         videos: [{ url: 'https://youtu.be/fa3yMKjca6s?t=343', creator: 'BitDynasty' }],
         difficulty: difficulty.EASY,
         omi: true,
+    },
+    {
+        lead: 'The Mandalorian and Grogu',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb (Pilot), Cara Dune, Colonel Ward, Grogu and Anzellans',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
     }
 ]
 
@@ -364,7 +373,16 @@ export const mandaloreDTMG: dataType[] = [
     successRate: successRate.UNRELIABLE,
     interactionType: [interactionType.AUTO],
     creator: 'anonymous'
-}
+},
+    {
+        lead: 'DTMG (SEE)',
+        others: 'SEE,Wat,Snowtrooper Commander,Bane',
+        notes: 'Med tech on DTMG,Blastech on SEE. Bane died quickly in wave 1 but rest of the battle went smoothly and easy from the moment SEE hit ult.I\'m guessing it could work with another remnant than Snowtrooper commander.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'MOFFGIDEONS3',
+        creator: 'anonymous',
+    }
 ]
 
 export const mandaloreBoKatan: dataType[] = [
@@ -378,5 +396,15 @@ export const mandaloreBoKatan: dataType[] = [
         difficulty: difficulty.HARD,
         successRate: successRate.UNRELIABLE,
         interactionType: [interactionType.MANUAL],
+    },
+    {
+        lead: 'BKM (GL Mando)',
+        others: 'Mandalorian and Grogu, Paz Vizla, The Mandalorian (Beskar Armor) IG-12 and Grogu,',
+        notes: 'Press auto. GL Mando has ult and r10, Paz has Omi',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'MANDALORBOKATAN, GLMANDOGROGU',
+        omi: true,
+        creator: 'anonymous',
     }
 ]

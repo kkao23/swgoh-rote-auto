@@ -476,6 +476,15 @@ export const mixedP2: dataType[] = [
         gameId: 'GLREY',
         creator: 'Tinnia',
     },
+    {
+        lead: 'The Mandalorian & Grogu',
+        gameId: 'GLMANDOGROGU',
+        others: 'R5D4, Zeb Orrelios (New Republic Pilot), Grogu & Anzellans, Colonel Ward',
+        notes: 'EASY Full Auto (completed it with R8-R10 characters) Auto results MAY vary depending on Relic Level.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    }
 ]
 
 export const jabbaP2: dataType[] = [
@@ -488,6 +497,15 @@ export const jabbaP2: dataType[] = [
         difficulty: difficulty.VERY_EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO]
+    },
+    {
+        lead: 'Jabba (Hondo)',
+        others: 'Hondo Ohnaka, Beskar Mando, Fennec Shand, Boba Fett',
+        notes: `I tried this at random, and only once. I was surprised it worked at all. Needs to be tested for reliability. Only Jabba and Hondo seem to matter. On auto, the other 3 are defeated fairly easily, but Jabba and Hondo kept each other (or themselves?) alive. They eventually took out Troopers one by one whatever order the AI decides on auto. Eventually Jabba revived the 3 others, and they lasted a round or two. Jabba and Hondo duo kept going on their own through 2/2 tiers.'`,
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'JABBATHEHUTT',
+        creator: 'anonymous',
     }
 ]
 

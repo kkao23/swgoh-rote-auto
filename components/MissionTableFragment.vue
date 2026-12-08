@@ -2,9 +2,8 @@
 import { useMediaQuery } from '@vueuse/core';
 import { type data as dataType } from './../models/data';
 import { difficulty, successRate, interactionType } from './../models/data';
-import { creatorMap } from '~/models/creators';
 import { getCharacterIcon } from '~/data/displayNames';
-import { buildVerifiedAccordion, buildCommunityAccordion } from '~/util/accordionHelpers';
+import { buildAccordion } from '~/util/accordionHelpers';
 import { useRouter, useRoute } from 'vue-router';
 import { nextTick, watch, computed, inject, onMounted, type Ref } from 'vue';
 import { trackEvent } from '~/util/analytics';
@@ -140,8 +139,7 @@ const accordionOpts = computed(() => ({
   initialIndex: initialDataIndexFromUrl.value,
 }));
 
-const verifiedAccordionItems = computed(() => buildVerifiedAccordion(accordionOpts.value));
-const communityAccordionItems = computed(() => buildCommunityAccordion(accordionOpts.value));
+const accordionItems = computed(() => buildAccordion(accordionOpts.value));
 
 const toast = useToast();
 
@@ -206,15 +204,17 @@ async function showToast(itemIndex: number) {
                     <p class="text-gray-300 text-lg">Coming soon</p>
                 </div>
                 
-                <UAccordion v-else :items="verifiedAccordionItems" v-model="openAccordionIndices">
+                <UAccordion v-else :items="accordionItems" v-model="openAccordionIndices">
                     <template #default="{ item, index, open }">
                         <UButton
                             class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:cursor-not-allowed aria-disabled:opacity-75 flex-shrink-0 font-medium rounded-md text-sm gap-x-1.5 px-2.5 py-1.5 text-gray-200 dark:text-gray-200 bg-primary-50 hover:bg-primary-100 disabled:bg-primary-50 aria-disabled:bg-primary-50 dark:bg-primary-950 dark:hover:bg-primary-900 dark:disabled:bg-primary-950 dark:aria-disabled:bg-primary-950 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary-500 dark:focus-visible:ring-primary-400 inline-flex items-center mb-1.5 w-full"
                             :class="{ 'opacity-40 grayscale': playerRoster?.isFetched && (!item.content.owned || !item.content.meetsRelic) }"
                             :ui="{ padding: { sm: 'py-4 px-4' } }">
                             <template #leading>
+                                <!-- Community submissions: reliability/interaction badges are unknown — spacer keeps rows aligned -->
+                                <div v-if="item.content.isCommunity" class="w-5 h-5 -my-1" aria-hidden="true"></div>
                                 <!-- Badge Cluster -->
-                                <div class="flex items-center gap-1 -my-1">
+                                <div v-else class="flex items-center gap-1 -my-1">
                                     <!-- Success Rate Badge -->
                                     <UTooltip v-if="successRateBadge(item.content.successRate)" @click.stop 
                                         :text="successRateBadge(item.content.successRate)!.tooltip"
@@ -305,80 +305,20 @@ async function showToast(itemIndex: number) {
                             <dt class="text-gray-200 font-semibold">Notes</dt>
                             <dd class="text-gray-300 mb-2">{{ item.content.notes }}</dd>
                         </dl>
-                        <div v-for="(video, index) in item.content.videos" class="flex items-center space-x-2">
-                            <a 
+                        <div v-for="(video, videoIndex) in item.content.videos" :key="videoIndex" class="flex items-center space-x-2">
+                            <a
                             class="text-blue-200 underline flex items-center space-x-2"
                             :href="video.url" target="_blank">
                             <img src="/icons/icons8-youtube.svg" alt="YouTube" class="h-6 w-6" />
-                            <span>Video</span>
+                            <span v-if="video.creator || item.content.creator">by {{ video.creator || item.content.creator }}</span>
+                            <span v-else>Video</span>
                             </a>
+                        </div>
+                        <div v-if="item.content.creator && !item.content.videos.some(v => v.creator)" class="mt-2">
+                            <span class="text-gray-400 text-xs">Suggested by {{ item.content.creator }}</span>
                         </div>
                     </template>
                 </UAccordion>
-                
-                <!-- Community Suggestions Section -->
-                <div v-if="communityAccordionItems.length > 0" class="mt-6">
-                    <div class="mb-3 px-3">
-                        <h4 class="text-sm font-semibold text-gray-300 uppercase tracking-wider">
-                            Community Suggestions
-                        </h4>
-                    </div>
-                    <UAccordion :items="communityAccordionItems">
-                        <template #default="{ item, index, open }">
-                            <UButton
-                                class="focus:outline-none focus-visible:outline-0 disabled:cursor-not-allowed disabled:opacity-75 aria-disabled:cursor-not-allowed aria-disabled:opacity-75 flex-shrink-0 font-medium rounded-md text-sm gap-x-1.5 px-2.5 py-1.5 text-gray-200 dark:text-gray-200 bg-primary-50 hover:bg-primary-100 disabled:bg-primary-50 aria-disabled:bg-primary-50 dark:bg-primary-950 dark:hover:bg-primary-900 dark:disabled:bg-primary-950 dark:aria-disabled:bg-primary-950 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-primary-500 dark:focus-visible:ring-primary-400 inline-flex items-center mb-1.5 w-full"
-                                :class="{ 'opacity-40 grayscale': playerRoster?.isFetched && (!item.content.owned || !item.content.meetsRelic) }"
-                                :ui="{ padding: { sm: 'py-4 px-4' } }">
-                                <img v-if="item.content.icon || getCharacterIcon(item.content.gameId)" :src="item.content.icon || getCharacterIcon(item.content.gameId)" class="h-9 w-9 rounded" />
-                                <span class="mission-team-label">{{ item.label }}</span>
-                                <span v-if="playerRoster?.isFetched && !item.content.owned" class="text-xs text-red-400/70 ml-1">unowned</span>
-                            <span v-else-if="playerRoster?.isFetched && !item.content.meetsRelic" class="text-xs text-amber-400/70 ml-1">below relic</span>
-                                <img v-if="item.content.omi" src="/icons/omi.png" alt="omicron" class="h-4 w-4" />
-                                <template #trailing>
-                                    <div class="flex items-center gap-0.5 ml-auto">
-                                        <VoteButtons
-                                            :phase="phase || ''"
-                                            :alignment="alignment || ''"
-                                            :position="position || ''"
-                                            :lead="item.content.lead"
-                                        />
-                                        <UIcon name="i-heroicons-chevron-right-20-solid" class="w-5 h-5 transform transition-transform duration-200"
-                                            :class="[open && 'rotate-90']" />
-                                    </div>
-                                </template>
-                            </UButton>
-                        </template>
-                        <template #item="{ item }">
-                            <div class="text-sm text-gray-300 space-y-4 px-4 py-3">
-                                <div>
-                                    <strong class="text-white">Team:</strong>
-                                    <p class="mt-1">{{ item.content.others }}</p>
-                                </div>
-                                <div>
-                                    <strong class="text-white">Notes:</strong>
-                                    <p class="mt-1 whitespace-pre-line">{{ item.content.notes }}</p>
-                                </div>
-                                <div v-if="item.content.videos && item.content.videos.length > 0">
-                                    <strong class="text-white">Videos:</strong>
-                                    <div class="mt-2 space-y-2">
-                                        <div v-for="(video, videoIndex) in item.content.videos" :key="videoIndex">
-                                            <a :href="video.url" target="_blank" rel="noopener noreferrer"
-                                                class="text-blue-400 hover:text-blue-300 underline flex items-center gap-2">
-                                                <img src="/icons/icons8-youtube.svg" alt="YouTube" class="h-4 w-4" />
-                                                <span v-if="video.creator || item.content.creator">by {{ video.creator || item.content.creator }}</span>
-                                                <span v-else>Watch Video</span>
-                                            </a>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div v-if="item.content.creator && !item.content.videos.length">
-                                    <strong class="text-white">Suggested by:</strong>
-                                    <p class="mt-1">{{ item.content.creator }}</p>
-                                </div>
-                            </div>
-                        </template>
-                    </UAccordion>
-                </div>
             </UCard>
         </UModal>
 

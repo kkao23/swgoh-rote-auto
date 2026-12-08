@@ -17,6 +17,7 @@ export interface AccordionItem {
     lead: string;
     gameId?: string;
     creator?: string;
+    isCommunity: boolean;
     owned: boolean;
     meetsRelic: boolean;
   };
@@ -37,34 +38,30 @@ export interface AccordionOptions {
   initialIndex: number | null;
 }
 
-/**
- * Teams whose |upvotes - downvotes| reaches this threshold are sorted
- * above teams below it (which fall through to ownership/success-rate order).
- */
-export const VOTE_SORT_THRESHOLD = 20;
+/** A community-submitted team: creator on the team or on any of its videos. */
+export function isCommunityTeam(d: TeamData): boolean {
+  return !!d.creator || !!d.videos?.some(v => v.creator);
+}
 
-/** Build the verified (non-community) accordion items. */
-export function buildVerifiedAccordion(opts: AccordionOptions): AccordionItem[] {
-  const verified = opts.data.filter(d => !d.videos?.some(v => v.creator) && !d.creator);
-
-  const sorted = [...verified].sort((a, b) => {
+/** Build accordion items for every team, sorted by community vote totals. */
+export function buildAccordion(opts: AccordionOptions): AccordionItem[] {
+  const sorted = [...opts.data].sort((a, b) => {
     // Saved teams first
     const aSaved = opts.isSaved(opts.phase, opts.alignment, opts.position, a.lead) ? 0 : 1;
     const bSaved = opts.isSaved(opts.phase, opts.alignment, opts.position, b.lead) ? 0 : 1;
     if (aSaved !== bSaved) return aSaved - bSaved;
 
-    // Vote-based sort
+    // Net votes descending — the primary community signal, regardless of difficulty
     const aKey = opts.getTeamKey(opts.phase, opts.alignment, opts.position, a.lead);
     const bKey = opts.getTeamKey(opts.phase, opts.alignment, opts.position, b.lead);
     const aVotes = opts.voteCounts[aKey] ?? 0;
     const bVotes = opts.voteCounts[bKey] ?? 0;
-    const aHas = Math.abs(aVotes) >= VOTE_SORT_THRESHOLD;
-    const bHas = Math.abs(bVotes) >= VOTE_SORT_THRESHOLD;
-    if (aHas || bHas) {
-      if (aHas && !bHas) return -1;
-      if (!aHas && bHas) return 1;
-      return bVotes - aVotes;
-    }
+    if (aVotes !== bVotes) return bVotes - aVotes;
+
+    // Curated teams above community-submitted ones (their metadata is unreliable)
+    const aCommunity = isCommunityTeam(a);
+    const bCommunity = isCommunityTeam(b);
+    if (aCommunity !== bCommunity) return aCommunity ? 1 : -1;
 
     // Ownership
     const aOwned = opts.isUnitOwned(a.gameId) ? 0 : 1;
@@ -96,50 +93,13 @@ export function buildVerifiedAccordion(opts: AccordionOptions): AccordionItem[] 
       successRate: d.successRate,
       interactionType: d.interactionType,
       icon: d.icon || getCharacterIcon(d.gameId),
+      creator: d.creator,
+      isCommunity: isCommunityTeam(d),
       lead: d.lead,
       gameId: d.gameId,
       owned: opts.isUnitOwned(d.gameId),
       meetsRelic: opts.meetsRelicReq(d.gameId),
     },
     defaultOpen: opts.initialIndex !== null ? opts.initialIndex === index : index === 0,
-  }));
-}
-
-/** Build the community-suggestion accordion items. */
-export function buildCommunityAccordion(opts: AccordionOptions): AccordionItem[] {
-  const community = opts.data.filter(d => d.videos?.some(v => v.creator) || d.creator);
-
-  const sorted = [...community].sort((a, b) => {
-    const aKey = opts.getTeamKey(opts.phase, opts.alignment, opts.position, a.lead);
-    const bKey = opts.getTeamKey(opts.phase, opts.alignment, opts.position, b.lead);
-    const aVotes = opts.voteCounts[aKey] ?? 0;
-    const bVotes = opts.voteCounts[bKey] ?? 0;
-
-    const aOwned = opts.isUnitOwned(a.gameId) ? 0 : 1;
-    const bOwned = opts.isUnitOwned(b.gameId) ? 0 : 1;
-    if (aOwned !== bOwned) return aOwned - bOwned;
-
-    return bVotes - aVotes;
-  });
-
-  return sorted.map(d => ({
-    label: !opts.isMobile && d.leadFull ? d.leadFull : d.lead,
-    content: {
-      others: d.others,
-      notes: d.notes,
-      videos: d.videos,
-      difficulty: d.difficulty,
-      omi: d.omi,
-      targeted: d.targeted,
-      successRate: d.successRate,
-      interactionType: d.interactionType,
-      icon: d.icon || getCharacterIcon(d.gameId),
-      creator: d.creator,
-      lead: d.lead,
-      gameId: d.gameId,
-      owned: opts.isUnitOwned(d.gameId),
-      meetsRelic: opts.meetsRelicReq(d.gameId),
-    },
-    defaultOpen: false,
   }));
 }

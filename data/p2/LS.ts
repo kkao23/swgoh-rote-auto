@@ -342,6 +342,16 @@ export const leftLSP2: dataType[] = [
         videos: [{ url: 'https://youtu.be/fa3yMKjca6s?t=243', creator: 'BitDynasty' }],
         difficulty: difficulty.EASY,
         omi: true,
+    },
+    {
+        lead: 'The Mandalorian and Grogu',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb (New Republic Pilot), Colonel Ward, Cara Dune, Grogu and Anzellans',
+        notes: 'Full Auto; no Ult on Mando or platoons necessary',
+        videos: [{url: 'https://youtu.be/m0jGFgjJosk'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]
 
@@ -535,10 +545,11 @@ export const rightLSP2: dataType[] = [
         lead: 'The Mandalorian and Grogu',
         gameId: 'GLMANDOGROGU',
         others: 'Zeb (New Republic Pilot), Colonel Ward, Cara Dune, Grogu and Anzellans',
-        notes: 'Full Auto; no Ult on Mando',
-        videos: [],
+        notes: 'Full Auto; no Ult on Mando or platoons necessary',
+        videos: [{url: 'https://youtu.be/m0jGFgjJosk'}],
         difficulty: difficulty.EASY,
-        creator: 'anonymous',
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]
 

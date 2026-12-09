@@ -140,6 +140,15 @@ export const acklayDSP2: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'anonymous',
+    },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Aurra, Fennec, Jango",
+        notes: "Last 3 can probably be any BH Mercenaries",
+        videos: [{url: 'https://youtu.be/U5KHNBovQYM'}],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        gameId: "emboandkeibu",
     }
 ]
 
@@ -273,15 +282,14 @@ export const reekDSP2: dataType[] = [
         interactionType: [interactionType.AUTO]
     },
     {
-        lead: 'Doctor Aphra (IG90)', gameId: 'DOCTORAPHRA',
+        lead: 'Doctor Aphra (IG90)', gameId: 'DOCTORAPHRA, IG90',
         others: 'IG-90, BT-1, 0-0-0 +1',
         notes: 'Super easy. Any 5th works, I usually use Sm33 or Grievous. Probably dont need 000',
-        videos: [],
+        videos: [{url: 'https://youtu.be/SlsFrWJlm1M'}],
         icon: '/icons/characters/tex.charui_doctoraphra.png',
-        difficulty: difficulty.EASY,
-        successRate: successRate.USUALLY,
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO],
-        creator: 'anonymous'
     },
     {
         lead: "Darth Vader",

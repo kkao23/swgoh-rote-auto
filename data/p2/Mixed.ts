@@ -315,8 +315,8 @@ export const mixedP2: dataType[] = [
     {
         lead: 'The Stranger', gameId: 'STRANGER',
         leadFull: 'The Stranger',
-        others: 'Starkiller, Malicos, Scavenger Rey, Plo Koon',
-        notes: 'full auto, last two replaceable',
+        others: 'Starkiller, Spider Maul, Scavenger Rey, Plo Koon',
+        notes: 'full auto, last two replaceable. Malicos works in place of Spider Maul if you don\'t have the latter',
         videos: [{ url: 'https://youtu.be/jlF8EHzwTck' }],
         icon: '/icons/characters/tex.charui_stranger.png',
         difficulty: difficulty.VERY_EASY,

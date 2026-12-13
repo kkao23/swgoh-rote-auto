@@ -276,9 +276,6 @@ async function showToast(itemIndex: number) {
                                         :position="position || ''"
                                         :lead="item.content.lead"
                                     />
-                                    <!-- Share -->
-                                    <UButton color="white" variant="outline" icon="i-heroicons-share" size="xs"
-                                        class="rounded-full text-blue-400" @click.stop="showToast(index)"/>
                                     <!-- Heart -->
                                     <UButton color="white" variant="ghost" size="xs"
                                         class="rounded-full"
@@ -316,6 +313,11 @@ async function showToast(itemIndex: number) {
                         </div>
                         <div v-if="item.content.creator && !item.content.videos.some(v => v.creator)" class="mt-2">
                             <span class="text-gray-400 text-xs">Suggested by {{ item.content.creator }}</span>
+                        </div>
+                        <div class="mt-2 flex justify-end">
+                            <!-- Share -->
+                            <UButton color="white" variant="outline" icon="i-heroicons-share" size="xs"
+                                class="rounded-full text-blue-400" @click="showToast(index)"/>
                         </div>
                     </template>
                 </UAccordion>

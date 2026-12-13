@@ -484,6 +484,15 @@ export const mixedP2: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'anonymous',
+    },
+    {
+        lead: 'Rotta',
+        gameId: 'RACCOON',
+        others: 'other hutt cartel',
+        notes: 'auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
     }
 ]
 
@@ -623,4 +632,13 @@ export const youngLandoP2: dataType[] = [
         creator: 'anonymous',
         omi: true
     },
+    {
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb-NRP, Ward, Grogu&Anzellans',
+        notes: 'Tier 1 - auto, Tier 2 - played manual, didn\'t try auto, may be doable',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+    }
 ]

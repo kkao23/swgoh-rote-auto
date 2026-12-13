@@ -408,6 +408,15 @@ export const nexuDSP2: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "EMPERORPALPATINE, MARAJADE",
         creator: "anonymous"
+    },
+    {
+        lead: 'Jabba ',
+        others: 'Usual suspects',
+        notes: 'Use only if he has no other place to be.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'JABBATHEHUTT',
+        creator: 'anonymous',
     }
 ]
 

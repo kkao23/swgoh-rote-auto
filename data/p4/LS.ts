@@ -227,6 +227,15 @@ export const lsGenericP4: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'anonymous',
+    },
+    {
+        lead: 'BAM',
+        gameId: 'THEMANDALORIANBESKARARMOR',
+        others: 'IG-11, IG-12, Paz, OG Mando',
+        notes: 'Full Auto at Mando Req relics',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
     }
 ]
 

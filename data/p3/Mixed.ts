@@ -241,6 +241,15 @@ export const fennecP3: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "BAYLANSKOLL, FENNECSHAND",
         creator: "Traj"
+    },
+    {
+        lead: 'General Skywalker',
+        others: 'Captain Rex, Fives, OG Rex',
+        notes: 'Full Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'GENERALSKYWALKER',
+        creator: 'Andy',
     }
 ]
 

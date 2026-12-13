@@ -384,6 +384,15 @@ export const lsRightP3: dataType[] = [
         gameId: "GRANDMASTERLUKE, KYLEKATARN",
         creator: "anonymous",
         omi: true
+    },
+    {
+        lead: 'Carson Teva',
+        gameId: 'CARSONTEVA',
+        others: 'Adelphi Ranger, Grogu and Anzeleans, R5-d4, Colonel Ward',
+        notes: 'Full Auto, maybe 70% effective',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Qwaze',
     }
 ]
 

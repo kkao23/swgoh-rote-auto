@@ -170,6 +170,15 @@ export const zeffoJedi: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "JEDIKNIGHTCAL, GRANDMASTERLUKE, JEDITRAININGLEIA, JEDIKNIGHTLUKE",
         creator: "Rhaegar Targaryen"
+    },
+    {
+        lead: 'JKCK (Leia)',
+        others: 'Leia, r2d2, drogan, han solo',
+        notes: 'easy manual, try to stan everyone',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'JEDIKNIGHTCAL, GLLEIA',
+        creator: 'anonymous',
     }
 ]
 
@@ -205,6 +214,15 @@ export const zeffoUFU: dataType[] = [
         interactionType: [interactionType.TARGET_START],
         targeted: true
     },
+    {
+        lead: 'The Mandalorian and Grogu',
+        gameId:'GLMANDOGROGU',
+        others: 'Grogu & Anzellians, Ahsoka Tano (Fulcrum), Cere Junda, Cal Kestis (BabyCal)',
+        notes: 'Full Auto; also attempted it on an ALT with CAT instead of BabyCal. She died instantly, but still won handily, and likely could hae auto\'d.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'mwdeav',
+    }
 ]
 
 export const zeffoCombat: dataType[] = [
@@ -288,7 +306,7 @@ export const zeffoCombat: dataType[] = [
         omi: true
     },
     {
-        lead: 'JMK', gameId: 'JEDIMASTERKENOBI',
+        lead: 'JML', gameId: 'JEDIMASTERKENOBI',
         leadFull: 'Jedi Master Luke Skywalker',
         others: 'POW, MQG, GK, Mace',
         notes: 'Dam immunity on GK, go after droids first, second wave save Mace 1Special for guardian with tenacity down. Easy on manual, hit or miss on auto.',
@@ -374,5 +392,14 @@ export const zeffoCombat: dataType[] = [
     videos: [],
     difficulty: difficulty.EASY,
     creator: 'Anonymous',
+    },
+    {
+        lead: 'JMK',
+        others: 'Padme, Ahsoka (Snips), GK, GAS',
+        notes: '1 wave - Damage Immunity on GK, auto, select human first. 2 wave - auto, target one droid first',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'JEDIMASTERKENOBI',
+        creator: 'anonymous',
     }
 ]

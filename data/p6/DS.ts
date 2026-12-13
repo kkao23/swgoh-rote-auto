@@ -78,6 +78,15 @@ export const dsGenericLeftP6: dataType[] = [
 ]
 
 export const dsGenericRightP6: dataType[] = [
+    {
+        lead: 'Darth Jar Jar',
+        gameId: 'DARTHJARJAR',
+        others: 'Darth Vader (Dual,s End), Ronin, Yoda (Dark Side Vision), Darth Malak',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'CarterTHX',
+    }
 ]
 
 export const darthVaderP6: dataType[] = [

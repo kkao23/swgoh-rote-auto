@@ -63,8 +63,18 @@ export const bottomLeftMixedP6: dataType[] = [
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.MANUAL],
         creator: 'Mar Trepodi',
-    }
-    ,
+    },
+    {
+        lead: 'Stranger (Maul HF)',
+        others: 'Maul (Hate-fueled), Starkiller, Visas Mar, GAS',
+        notes: 'Auto',
+        videos: [
+            { url: 'https://youtu.be/0eDQhrKO7pE' },
+        ],
+        difficulty: difficulty.EASY,
+        gameId: 'STRANGER',
+        creator: 'Mar Trepodi',
+    },
     {
         lead: 'Maz', gameId: 'MAZKANATA',
         others: 'Smee, kix, quiggold, and ithano',

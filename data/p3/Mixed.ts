@@ -22,6 +22,16 @@ export const boKatanP3: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: "MANDALORBOKATAN, IG12, THEMANDALORIANBESKARARMOR",
         creator: "Traj"
+    },
+    {
+        lead: 'BKM (GL Mando)',
+        gameId: 'GLMANDOGROGU, MANDALORBOKATAN, THEMANDALORIANBESKARARMOR',
+        others: 'GL Mando',
+        notes: 'easy auto',
+        videos: [{ url: 'https://youtu.be/5nUsY5hgLFk' }],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]
 
@@ -250,6 +260,15 @@ export const fennecP3: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: 'GENERALSKYWALKER',
         creator: 'Andy',
+    },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Zam, Fennec, Jango",
+        notes: "Zam and Jango can probably be any BH Mercenaries",
+        videos: [{url: 'https://youtu.be/y2zFfCSjntA'}],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        gameId: "emboandkeibu",
     }
 ]
 

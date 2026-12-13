@@ -201,7 +201,25 @@ export const dsGenericP3: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: 'GRIEVOUS',
         creator: 'anonymous',
-    }
+    },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Zam, Fennec, Jango",
+        notes: "Jango anti revive is helpful. Fast but not sure if totally consistent",
+        videos: [{url: 'https://youtu.be/vK5AFTfuPMg'}],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.NINETY_PERCENT,
+        gameId: "emboandkeibu",
+    },
+    {
+        lead: 'Veers', gameId: 'VEERS',
+        others: 'Dark Trooper, Piett, Starck, Range Trooper',
+        notes: 'Scary, not consistent. I played on manual. Only recommended if you really like the team',
+        videos: [{ url: 'https://youtu.be/pCblfSuisew' }],
+        difficulty: difficulty.HARD,
+        successRate: successRate.USUALLY,
+        interactionType: [interactionType.MANUAL],
+    },
 ]
 
 export const dsEmpireP3: dataType[] = [

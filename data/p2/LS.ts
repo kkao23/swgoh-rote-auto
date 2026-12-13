@@ -352,7 +352,17 @@ export const leftLSP2: dataType[] = [
         difficulty: difficulty.EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO],
-    }
+    },
+    {
+        lead: "JMLS (JTL)",
+        others: "Jedi Training Leia, JKL, Mara Jade Skywalker, Hermit Yoda",
+        notes: "Auto",
+        videos: [{url: 'https://youtu.be/032J4MpvC54'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+        gameId: "GRANDMASTERLUKE, LEIAJEDITRAINING, JEDIKNIGHTLUKE",
+    },
 ]
 
 export const rightLSP2: dataType[] = [
@@ -523,7 +533,7 @@ export const rightLSP2: dataType[] = [
         interactionType: [interactionType.AUTO],
     },
     {
-        lead: "JMLS",
+        lead: "JMLS (JKCK)",
         others: "JKLS, Hyoda, JKCK, GAS",
         notes: "Auto",
         videos: [],
@@ -550,7 +560,17 @@ export const rightLSP2: dataType[] = [
         difficulty: difficulty.EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO],
-    }
+    },
+    {
+        lead: "JMLS (JTL)",
+        others: "Jedi Training Leia, JKL, Mara Jade Skywalker, Hermit Yoda",
+        notes: "Auto",
+        videos: [{url: 'https://youtu.be/032J4MpvC54'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+        gameId: "GRANDMASTERLUKE, LEIAJEDITRAINING, JEDIKNIGHTLUKE",
+    },
 ]
 
 export const zeffoUnlock: dataType[] = [

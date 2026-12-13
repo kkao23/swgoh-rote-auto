@@ -220,13 +220,14 @@ export const lsGenericP4: dataType[] = [
         creator: "Anonymous"
     },
     {
-        lead: 'The Mandalorian & Grogu',
-        gameId: 'GLMANDO',
-        others: 'R5D4, Grogu & Anzellans, Mara Jade Skywalker, Zeb Orrelios (New Republic Pilot)',
-        notes: 'I used high relic characters R9/R10 didn’t Auto but prob Could have. Battle was Super easy. Used system recommends Mods, nothing special. 100% Win at R9/10 tier. Can not guarantee results at lower Relics.',
-        videos: [],
-        difficulty: difficulty.EASY,
-        creator: 'anonymous',
+        lead: 'The Mandalorian and Grogu',
+        others: 'Pilot Zeb, Col. Ward, R5, Grogu and the Anzellans. Any New Repulic should work',
+        notes: 'Auto',
+        videos: [{url: 'https://youtu.be/sMwak6d7M0w'}],
+        gameId: 'GLMANDOGROGU',
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO]
     },
     {
         lead: 'BAM',

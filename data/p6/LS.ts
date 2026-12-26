@@ -105,7 +105,7 @@ export const genericLSP6: dataType[] = [
     videos: [],
     difficulty: difficulty.EASY,
     creator: 'Artha Dragon',
-}
+},
 ]
 
 export const cassianLSP6: dataType[] = [

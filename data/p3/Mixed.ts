@@ -574,7 +574,18 @@ export const mixedTopLeftP3: dataType[] = [
         difficulty: difficulty.EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO]
-    }
+    },
+    {
+        lead: 'Embo & Keibu',
+        others: 'Fennec, B1 Merc Droid, Dengar, Embo',
+        notes: 'Auto',
+        videos: [
+            { url: 'https://youtu.be/FRCBTaq7St8' },
+        ],
+        difficulty: difficulty.EASY,
+        creator: 'Mar Trepodi',
+        gameId: "emboandkeibu",
+    },
 ]
 
 export const mixedP3Ships: dataType[] = [

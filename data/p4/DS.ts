@@ -314,4 +314,14 @@ export const dsSortie: dataType[] = [
         creator: 'anonymous',
         gameId: 'DARTHJARJAR',
     },
+    {
+        lead: 'Darth Jar Jar (omi)',
+        others: 'Ronin, Yoda DSV omicron, +2',
+        notes: 'Do not use Sith Empire or any GLs. I have used wat and dooku as second two and DVDE and Dooku. Both have worked both times. Make sure you have a tanky and fast Yoda. Your whole team will sometimes die but DJJ and Yoda will solo both waves.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        omi: true,
+        gameId: 'DARTHJARJAR',
+        creator: 'Josh Castle',
+    }
 ]

@@ -185,6 +185,16 @@ export const mixedCombatTopRightP5: dataType[] = [
         difficulty: difficulty.EASY,
         creator: 'Mar Trepodi',
         omi: true
+    },
+    {
+        lead: 'Boss Nass',
+        others: 'Gungans',
+        notes: 'Full auto needs omicron',
+        videos: [],
+        difficulty: difficulty.EASY,
+        gameId: 'BOSSNASS',
+        creator: 'anonymous',
+        omi: true
     }
 ]
 
@@ -353,6 +363,16 @@ export const mixedCombatBottomLeftP5: dataType[] = [
     difficulty: difficulty.EASY,
     omi: true,
     creator: 'Anonymous',
+    },
+    {
+        lead: 'Embo and Keibu (omi)',
+        others: 'Jango, fennec, Merc B12, BFSOJ',
+        notes: 'Embo omicron. Captive nest in second wave. but overall easy with omicron',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'anonymous',
+        gameId: "emboandkeibu",
+        omi: true
     }
 ];
 

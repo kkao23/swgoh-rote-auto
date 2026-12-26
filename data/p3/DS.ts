@@ -293,6 +293,15 @@ export const dsEmpireP3: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: 'EMPERORPALPATINE',
         creator: 'DGrass639',
+    },
+    {
+        lead: 'General Veers',
+        gameId: 'VEERS',
+        others: 'Piett, Moff Gideon, Range Trooper, any other imperial trooper except dark trooper',
+        notes: 'These are from the relic 9 LSBs. TM Train is your friend. Leave someone to kill last second when an enemy is about to take their turn.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'LookScanShoot',
     }
 ]
 

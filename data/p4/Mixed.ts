@@ -497,6 +497,24 @@ export const mixedGenericP4: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'anonymous',
+    },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Aurra, Fennec, Jango",
+        notes: "Last 3 can probably be any BH Mercenaries",
+        videos: [],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        gameId: "emboandkeibu",
+    },
+    {
+        lead: 'Rotta',
+        gameId: 'RACCOON',
+        others: 'Any Hutt Cartel',
+        notes: 'Auto',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Josh Castle',
     }
 ]
 

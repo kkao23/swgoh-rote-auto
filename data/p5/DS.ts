@@ -98,6 +98,15 @@ export const dsBottomRightP5: dataType[] = [
         difficulty: difficulty.EASY,
         creator: 'anonymous',
         omi: true
+    },
+    {
+        lead: 'Embo & Keibu (omi)',
+        others: 'B1, Fennec, Aura, Jango',
+        notes: 'Easy Autoplay, Platoons are beneficial.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Justpure CR',
+        omi: true
     }
 ]
 
@@ -188,6 +197,15 @@ export const dsTopMidP5: dataType[] = [
         difficulty: difficulty.EASY,
         creator: 'anonymous',
         gameId: 'LORDVADER',
+    },
+    {
+        lead: 'Embo & Keibu (omi)',
+        others: 'B1, Fennec, Aura, Jango',
+        notes: 'Easy Autoplay, Platoons are beneficial.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Justpure CR',
+        omi: true
     }
 ]
 
@@ -275,6 +293,16 @@ export const dsLeftP5: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'Artha Dragon',
+    },
+    {
+        lead: 'Embo & Keibu (omi)',
+        others: 'B1, Fennec, Aura, Jango',
+        notes: 'Easy Autoplay, Platoons are beneficial.',
+        videos: [],
+        difficulty: difficulty.EASY,
+        creator: 'Justpure CR',
+        omi: true,
+        gameId: 'emboandkeibu'
     }
 ]
 

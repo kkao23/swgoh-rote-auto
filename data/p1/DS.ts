@@ -449,6 +449,15 @@ export const topDSP1: dataType[] = [
         successRate: successRate.USUALLY,
         interactionType: [interactionType.TARGET_START],
     },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Aurra, Fennec, Jango",
+        notes: "Last 3 can probably be any BH Mercenaries",
+        videos: [{url: 'https://youtu.be/8vfY5PhdyT0'}],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        gameId: "emboandkeibu",
+    }
 ];
 
 export const lvP1: dataType[] = [

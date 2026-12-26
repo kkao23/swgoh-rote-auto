@@ -417,6 +417,15 @@ export const nexuDSP2: dataType[] = [
         difficulty: difficulty.EASY,
         gameId: 'JABBATHEHUTT',
         creator: 'anonymous',
+    },
+    {
+        lead: "Embo and Keibu",
+        others: "B1 Mercenary Droid, Aurra, Fennec, Jango",
+        notes: "Last 3 can probably be any BH Mercenaries",
+        videos: [{url: 'https://youtu.be/VsZXoLkm4p4'}],
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        gameId: "emboandkeibu",
     }
 ]
 

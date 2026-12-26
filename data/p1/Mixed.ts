@@ -95,6 +95,16 @@ export const qiraMixedP1: dataType[] = [
         interactionType: [interactionType.AUTO],
         creator: "anonymous"
     },
+    {
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU, QIRA, L3_37',
+        others: 'Zeb, Grogu and Anzellans',
+        notes: 'Easy full auto',
+        videos: [{ url: 'https://youtu.be/GnDo2H6G9eQ'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+    }
 ]
 
 export const mixedP1: dataType[] = [
@@ -384,6 +394,17 @@ export const mixedP1: dataType[] = [
         difficulty: difficulty.VERY_EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO],
+    },
+    {
+        lead: 'JMK', gameId: 'JEDIMASTERKENOBI',
+        leadFull: 'Jedi Master Kenobi',
+        others: 'Snips, CAT, Padme, GR Tank',
+        notes: 'auto',
+        videos: [{ url: 'https://youtu.be/SSDekIcsuUY' }],
+        icon: '/icons/characters/tex.charui_globiwan.png',
+        difficulty: difficulty.VERY_EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO]
     },
 ]
 

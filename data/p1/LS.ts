@@ -556,5 +556,16 @@ export const genericLSP1: dataType[] = [
         difficulty: difficulty.VERY_EASY,
         successRate: successRate.CONSISTENT,
         interactionType: [interactionType.AUTO]
-    }
+    },
+    {
+        lead: "Carson Teva",
+        gameId: "CARSONTEVA",
+        others: "Adelphi Ranger, R5-D4, Grogu & Anzelans, Zeb Orrelios (New republic pilot)",
+        notes: "Auto",
+        videos: [{ url: 'https://youtu.be/An4rxUB0AaY' }],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+        omi: false,
+    },
 ]

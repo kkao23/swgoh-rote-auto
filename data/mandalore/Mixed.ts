@@ -398,13 +398,13 @@ export const mandaloreBoKatan: dataType[] = [
         interactionType: [interactionType.MANUAL],
     },
     {
-        lead: 'BKM (GL Mando)',
-        others: 'Mandalorian and Grogu, Paz Vizla, The Mandalorian (Beskar Armor) IG-12 and Grogu,',
-        notes: 'Press auto. GL Mando has ult and r10, Paz has Omi',
-        videos: [],
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU, MANDALORBOKATAN',
+        others: 'Grogu and Anzellans, BAM, IG 12 and Grogu',
+        notes: 'Easy full auto. I had full platoons',
+        videos: [{ url: 'https://youtu.be/OYUTLPUwCwQ'}],
         difficulty: difficulty.EASY,
-        gameId: 'MANDALORBOKATAN, GLMANDOGROGU',
-        omi: true,
-        creator: 'anonymous',
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]

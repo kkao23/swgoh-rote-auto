@@ -207,12 +207,13 @@ export const lsLeftP3: dataType[] = [
     },
     {
         lead: 'GL Mando',
-        others: 'Grogu&Anzellans, Zeb (Pilot), Colonel Ward, R5-D4',
-        notes: 'Auto',
-        videos: [],
-        difficulty: difficulty.EASY,
-        creator: 'anonymous',
         gameId: 'GLMANDOGROGU',
+        others: 'Zeb, Cara, Grogu and Anzellans, Ward',
+        notes: 'Easy full auto',
+        videos: [{ url: 'https://youtu.be/m-B5BHZ0Z54'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]
 
@@ -393,6 +394,16 @@ export const lsRightP3: dataType[] = [
         videos: [],
         difficulty: difficulty.EASY,
         creator: 'Qwaze',
+    },
+    {
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU',
+        others: 'Zeb, Cara, Grogu and Anzellans, Ward',
+        notes: 'Easy full auto',
+        videos: [{ url: 'https://youtu.be/m-B5BHZ0Z54'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]
 

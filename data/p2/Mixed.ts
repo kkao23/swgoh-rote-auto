@@ -635,10 +635,11 @@ export const youngLandoP2: dataType[] = [
     {
         lead: 'GL Mando',
         gameId: 'GLMANDOGROGU',
-        others: 'Zeb-NRP, Ward, Grogu&Anzellans',
-        notes: 'Tier 1 - auto, Tier 2 - played manual, didn\'t try auto, may be doable',
-        videos: [],
+        others: 'Zeb, Cara, Grogu and Anzellans',
+        notes: 'Easy full auto',
+        videos: [{ url: 'https://youtu.be/TxHYwui1sGA'}],
         difficulty: difficulty.EASY,
-        creator: 'anonymous',
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
     }
 ]

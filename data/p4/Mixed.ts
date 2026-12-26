@@ -100,6 +100,16 @@ export const mixedQiraP4: dataType[] = [
         gameId: 'DASHRENDAR, JAXXON, QIRA, L3_37',
         omi: true
     },
+    {
+        lead: 'GL Mando',
+        gameId: 'GLMANDOGROGU, QIRA, L3_37',
+        others: 'Zeb, Grogu and Anzellans',
+        notes: 'Easy full auto',
+        videos: [{ url: 'https://youtu.be/nt4UKG-WUx4'}],
+        difficulty: difficulty.EASY,
+        successRate: successRate.CONSISTENT,
+        interactionType: [interactionType.AUTO],
+    }
 ]
 
 export const mixedGenericP4: dataType[] = [
